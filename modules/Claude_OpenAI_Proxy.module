@@ -1,5 +1,5 @@
 #!name=Claude and OpenAI Proxy
-#!desc=Rules:5557 Created:2026-11-25 11:36:14 +08:00
+#!desc=Rules:5559 Created:2026-12-03 16:09:48 +08:00
 
 # Claude/OpenAI PROXY, merged HK coverage, and exact regional service routes.
 # Module order: this module, independently subscribed direct_list, then reject_list.
@@ -161,6 +161,7 @@ IP-CIDR,17.57.145.137/32,DIRECT,no-resolve
 # =========================================================
 DOMAIN-SUFFIX,google.com,DIRECT
 DOMAIN,imap.gmail.com,DIRECT
+DOMAIN,smtp.gmail.com,DIRECT
 DOMAIN-SUFFIX,google.hk,DIRECT
 DOMAIN-SUFFIX,googleapis.com,DIRECT
 DOMAIN-SUFFIX,gstatic.com,DIRECT
@@ -5678,6 +5679,7 @@ DOMAIN,cgi.connect.qq.com,DIRECT
 DOMAIN,dldir1v6.qq.com,DIRECT
 DOMAIN,gtimg.wechatpay.cn,DIRECT
 DOMAIN,imap.qq.com,DIRECT
+DOMAIN,smtp.qq.com,DIRECT
 DOMAIN,launchwxacode.wxqcloud.qq.com.cn,DIRECT
 DOMAIN,prewxacode.wxqcloud.qq.com.cn,DIRECT
 DOMAIN,shortconn.im.qcloud.com,DIRECT
